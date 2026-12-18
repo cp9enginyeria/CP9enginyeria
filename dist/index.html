@@ -11,7 +11,12 @@
 <body>
   <a class="skip-link" href="#contingut">Anar al contingut</a>
   <header class="site-header" id="inici"><div class="nav-wrap">
-    <a class="brand logo-frame" href="#inici" aria-label="CP9 Enginyeria, inici"><img src="assets/cp9-logo.jpg" alt="CP9 Enginyeria"></a>
+    <a class="brand logo-wordmark" href="#inici" aria-label="CP9 Enginyeria, inici">
+      <svg class="wordmark-svg" viewBox="385 275 575 205" role="img" aria-label="CP9 Enginyeria">
+        <defs><filter id="blue-wordmark" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .027 0 0 0 0 .231 0 0 0 0 .435 .2126 .7152 .0722 0 0"/><feComponentTransfer><feFuncA type="discrete" tableValues="0 0 0 1 1"/></feComponentTransfer></filter></defs>
+        <image href="assets/cp9-logo.jpg" width="1344" height="756" filter="url(#blue-wordmark)"/>
+      </svg>
+    </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Obrir el menú"><span></span><span></span></button>
     <nav id="menu" aria-label="Navegació principal"><a href="#serveis">Serveis</a><a href="#collaborem">Col·laborem</a><a href="#metode">Com treballem</a><a class="nav-cta" href="#contacte">Parlem del projecte</a></nav>
   </div></header>
@@ -50,6 +55,6 @@
     </section>
     <section class="contact section-pad" id="contacte"><div class="contact-copy reveal"><div class="section-label light">04 — Contacte</div><h2>Parlem del teu<br>projecte?</h2><p>Explica’ns què necessites i estudiarem la millor manera d’abordar-ho.</p></div><div class="contact-actions reveal"><a class="button light-button" href="mailto:info@cp9enginyeria.com">info@cp9enginyeria.com</a></div></section>
   </main>
-  <footer><a class="brand logo-frame footer-logo" href="#inici"><img src="assets/cp9-logo.jpg" alt="CP9 Enginyeria"></a><p>Enginyeria tècnica al servei del projecte.</p><p>© <span id="year"></span> CP9 Enginyeria</p></footer>
+  <footer><a class="brand logo-wordmark footer-logo" href="#inici" aria-label="CP9 Enginyeria, inici"><svg class="wordmark-svg" viewBox="385 275 575 205" role="img" aria-label="CP9 Enginyeria"><defs><filter id="blue-wordmark-footer" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .027 0 0 0 0 .231 0 0 0 0 .435 .2126 .7152 .0722 0 0"/><feComponentTransfer><feFuncA type="discrete" tableValues="0 0 0 1 1"/></feComponentTransfer></filter></defs><image href="assets/cp9-logo.jpg" width="1344" height="756" filter="url(#blue-wordmark-footer)"/></svg></a><p>Enginyeria tècnica al servei del projecte.</p><p>© <span id="year"></span> CP9 Enginyeria</p></footer>
   <script src="assets/main.js"></script>
 </body></html>
