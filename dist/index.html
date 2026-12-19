@@ -57,20 +57,40 @@
     </section>
     <section class="projects section-pad" id="projectes">
       <div class="section-label reveal">03 — Projectes realitzats</div>
-      <div class="projects-heading reveal"><h2>Experiència aplicada<br>a cada projecte.</h2><p>Aquest visualitzador està preparat per incorporar fotografies i dades de projectes reals. Les fitxes actuals indiquen les tipologies de treball i estan pendents del material definitiu.</p></div>
+      <div class="projects-heading reveal"><h2>Experiència aplicada<br>a cada projecte.</h2><p>Una selecció visual de treballs en instal·lacions, energia fotovoltaica i gestió tècnica de projectes.</p></div>
       <div class="project-viewer reveal" tabindex="0" aria-roledescription="carrusel" aria-label="Projectes de CP9 Enginyeria">
         <div class="project-track">
           <article class="project-slide is-active" aria-hidden="false">
-            <div class="project-art art-installations"><span class="art-label">Fitxa en preparació</span><div class="line-drawing"><i></i><i></i><i></i><b></b></div></div>
-            <div class="project-info"><p class="project-type">Tipologia · Instal·lacions</p><h3>Projectes d’instal·lacions</h3><p>Espai reservat per mostrar l’abast, els sistemes projectats i les imatges d’una actuació real.</p></div>
+            <div class="project-art project-gallery" data-gallery>
+              <img class="project-main-image" src="assets/projects/installacions-01.jpeg" alt="Quadre elèctric i canalitzacions d’una instal·lació tècnica">
+              <span class="gallery-count" aria-live="polite">01 / 04</span>
+              <div class="project-thumbs" aria-label="Fotografies del projecte d’instal·lacions">
+                <button class="is-active" type="button" data-gallery-src="assets/projects/installacions-01.jpeg" data-gallery-alt="Quadre elèctric i canalitzacions d’una instal·lació tècnica" aria-label="Veure fotografia 1"><img src="assets/projects/installacions-01.jpeg" alt="" loading="lazy"></button>
+                <button type="button" data-gallery-src="assets/projects/installacions-02.jpg" data-gallery-alt="Sala tècnica amb quadres, cablejat i equips elèctrics" aria-label="Veure fotografia 2"><img src="assets/projects/installacions-02.jpg" alt="" loading="lazy"></button>
+                <button type="button" data-gallery-src="assets/projects/installacions-03.jpg" data-gallery-alt="Quadre de control i automatització cablejat" aria-label="Veure fotografia 3"><img src="assets/projects/installacions-03.jpg" alt="" loading="lazy"></button>
+                <button type="button" data-gallery-src="assets/projects/installacions-04.png" data-gallery-alt="Infraestructura MEP amb conductes i safates en sostre de formigó" aria-label="Veure fotografia 4"><img src="assets/projects/installacions-04.png" alt="" loading="lazy"></button>
+              </div>
+            </div>
+            <div class="project-info"><p class="project-type">Tipologia · Instal·lacions</p><h3>Projectes d’instal·lacions</h3><p>Execució i integració de quadres, canalitzacions, control i infraestructures MEP.</p></div>
           </article>
           <article class="project-slide" aria-hidden="true">
-            <div class="project-art art-energy"><span class="art-label">Fitxa en preparació</span><div class="sun-mark"></div><div class="energy-grid"></div></div>
-            <div class="project-info"><p class="project-type">Tipologia · Energia</p><h3>Energies renovables</h3><p>Espai reservat per explicar objectius, solució energètica i resultats d’un projecte executat.</p></div>
+            <div class="project-art project-gallery" data-gallery>
+              <img class="project-main-image" src="assets/projects/fotovoltaica-01.jpg" alt="Instal·lació fotovoltaica sobre una coberta amb vista al mar" loading="lazy">
+              <span class="gallery-count" aria-live="polite">01 / 03</span>
+              <div class="project-thumbs" aria-label="Fotografies del projecte fotovoltaic">
+                <button class="is-active" type="button" data-gallery-src="assets/projects/fotovoltaica-01.jpg" data-gallery-alt="Instal·lació fotovoltaica sobre una coberta amb vista al mar" aria-label="Veure fotografia 1"><img src="assets/projects/fotovoltaica-01.jpg" alt="" loading="lazy"></button>
+                <button type="button" data-gallery-src="assets/projects/fotovoltaica-02.jpg" data-gallery-alt="Camp de panells fotovoltaics instal·lat sobre una coberta" aria-label="Veure fotografia 2"><img src="assets/projects/fotovoltaica-02.jpg" alt="" loading="lazy"></button>
+                <button type="button" data-gallery-src="assets/projects/fotovoltaica-03.png" data-gallery-alt="Inversor fotovoltaic i quadres de protecció instal·lats en paret" aria-label="Veure fotografia 3"><img src="assets/projects/fotovoltaica-03.png" alt="" loading="lazy"></button>
+              </div>
+            </div>
+            <div class="project-info"><p class="project-type">Tipologia · Energia</p><h3>Fotovoltaica</h3><p>Instal·lacions fotovoltaiques sobre coberta, equips inversors i sistemes de protecció.</p></div>
           </article>
           <article class="project-slide" aria-hidden="true">
-            <div class="project-art art-management"><span class="art-label">Fitxa en preparació</span><div class="plan-grid"><i></i><i></i><i></i><i></i></div></div>
-            <div class="project-info"><p class="project-type">Tipologia · Gestió</p><h3>Direcció i gestió de projectes</h3><p>Espai reservat per presentar el procés, la coordinació i el desenvolupament d’una obra real.</p></div>
+            <div class="project-art project-gallery single-image" data-gallery>
+              <img class="project-main-image" src="assets/projects/gestio-projectes-01.png" alt="Seguiment tècnic d’una instal·lació fotovoltaica sobre coberta" loading="lazy">
+              <span class="gallery-count" aria-live="polite">01 / 01</span>
+            </div>
+            <div class="project-info"><p class="project-type">Tipologia · Gestió</p><h3>Gestió de projectes</h3><p>Seguiment tècnic, control de l’execució i coordinació sobre el terreny.</p></div>
           </article>
         </div>
         <div class="project-controls"><p><span id="project-current">01</span> / 03</p><div class="control-buttons"><button type="button" data-project-prev>Anterior</button><button type="button" data-project-next>Següent</button></div></div>
