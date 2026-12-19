@@ -62,7 +62,7 @@ document.addEventListener('visibilitychange',()=>galleries.forEach((gallery,i)=>
 reducedMotion.addEventListener?.('change',()=>galleries.forEach((gallery,i)=>i===activeProject?gallery.schedule():gallery.stop()));
 galleries[0]?.schedule();
 
-document.querySelector('#contact-form').addEventListener('submit',event=>{event.preventDefault();const data=new FormData(event.currentTarget);const subject=`Consulta web — ${data.get('service')}`;const body=[`Nom: ${data.get('name')}`,`Correu: ${data.get('email')}`,`Telèfon: ${data.get('phone')||'No indicat'}`,`Servei: ${data.get('service')}`,'',data.get('message')].join('\n');window.location.href=`mailto:tecnic@cp9enginyeria.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`});
+document.querySelector('#contact-form').addEventListener('submit',event=>{event.preventDefault();const data=new FormData(event.currentTarget);const spanish=window.cp9Language==='es';const subject=`${spanish?'Consulta web':'Consulta web'} — ${data.get('service')}`;const body=spanish?[`Nombre: ${data.get('name')}`,`Correo: ${data.get('email')}`,`Teléfono: ${data.get('phone')||'No indicado'}`,`Servicio: ${data.get('service')}`,'',data.get('message')]:[`Nom: ${data.get('name')}`,`Correu: ${data.get('email')}`,`Telèfon: ${data.get('phone')||'No indicat'}`,`Servei: ${data.get('service')}`,'',data.get('message')];window.location.href=`mailto:tecnic@cp9enginyeria.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.join('\n'))}`});
 
 const heroVideo=document.querySelector('.hero-video-media');
 if(heroVideo&&reducedMotion.matches)heroVideo.pause();

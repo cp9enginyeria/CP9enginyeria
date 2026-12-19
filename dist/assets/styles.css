@@ -6,6 +6,10 @@
 
 /* Enquadrament del fitxer original: elimina visualment el marge blau de la fotografia */
 .logo-frame img{width:236%;height:auto;max-width:none;object-fit:initial;transform:translate(-29%,-36.5%)}
+
+/* Selector d’idioma */
+.language-switcher{display:inline-flex;align-items:center;gap:.35rem;margin-left:.15rem;font:600 .76rem "Manrope";letter-spacing:.08em}.language-switcher button{padding:.35rem .15rem;border:0;border-bottom:1px solid transparent;background:transparent;color:#73808b;font:inherit;cursor:pointer}.language-switcher button:hover,.language-switcher button:focus-visible,.language-switcher button.is-active{color:var(--blue);border-bottom-color:var(--blue)}.language-switcher button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.language-switcher span{color:#a7b0b7}
+@media(max-width:850px){.language-switcher{margin:1rem 0 0}.language-switcher button{font-size:.9rem}}
 .logo-wordmark{width:172px;height:62px;align-items:center}.wordmark-svg{display:block;width:100%;height:auto;overflow:visible}.footer-logo{width:190px;height:auto}
 @media(max-width:520px){.logo-wordmark{width:145px;height:52px}.footer-logo{width:175px;height:auto}}
 
