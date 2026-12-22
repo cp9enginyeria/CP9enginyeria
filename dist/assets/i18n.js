@@ -112,7 +112,8 @@ const translations={
   "Explica’ns el projecte":"Cuéntanos el proyecto",
   "En prémer “Preparar el missatge”, s’obrirà la teva aplicació de correu. La web no emmagatzema aquestes dades.":"Al pulsar «Preparar el mensaje», se abrirá tu aplicación de correo. La web no almacena estos datos.",
   "Preparar el missatge":"Preparar el mensaje",
-  "Solvència i rigor al servei del teu projecte.":"Solvencia y rigor al servicio de tu proyecto."
+  "Solvència i rigor al servei del teu projecte.":"Solvencia y rigor al servicio de tu proyecto.",
+  "Política de privacitat":"Política de privacidad"
 };
 
 const attributeTranslations={
